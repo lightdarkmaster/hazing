@@ -20,5 +20,17 @@ function getMaxProduct(arr){
     const product = max * min;
     return product;
 }
+const testObject = {
+    "Name": "Chan",
+    "Age": 25,
+    "Address": "123 Main St",
+    "Weight": 70
+};
 
+
+
+
+
+console.log((testObject))
+console.log(testObject.Name);
 console.log(getMaxProduct(arr));
