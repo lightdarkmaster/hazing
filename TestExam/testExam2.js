@@ -28,9 +28,23 @@ const testObject = {
 };
 
 
+const anotherObject = {
+    "Name": "Chan",
+    "Age": 25,
+    "Address": "123 Main St",
+    "Weight": 70,
+    "favoriteColor": [
+        "red",
+        "blue",
+        "green"
+    ]
+};
+
+
+
 
 
 
 console.log((testObject))
-console.log(testObject.Name);
-console.log(getMaxProduct(arr));
+// console.log(testObject.Name);
+// console.log(getMaxProduct(arr));
