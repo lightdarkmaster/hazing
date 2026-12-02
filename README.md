@@ -1,0 +1,1 @@
+The first ; is a greek question mark, and the second ; is a normal semicolon.
