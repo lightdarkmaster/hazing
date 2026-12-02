@@ -3,28 +3,35 @@ package practice.guessNumber;
 import java.util.Scanner;
 
 class guessNumber {
-        public static double number = 10;
-        public static double guessNumber;
-        private static boolean correct;
-    public static void main(String[] args) {
+
+ public static void main(String[] args) {
+
+        double number = 10;
+        double guessNumber = 0;
+
+        Scanner input = new Scanner(System.in);
 
         do {
-             try (Scanner input = new Scanner(System.in)) {
-                System.out.println("Enter Guess Number : ");
-                guessNumber = input.nextDouble();
-            }
+            System.out.print("Enter Guess Number: ");
+            guessNumber = input.nextDouble();
+
             if (guessNumber > number) {
-                System.out.println("Your Guess it too High ");
+                System.out.println("Your guess is too High!");
+
             } else if (guessNumber < number) {
-                System.out.println("Your Guess is too Low ");
+                System.out.println("Your guess is too Low!");
+
             } else {
-                System.out.println("You got It! ");
-                correct = true;
+                System.out.println("You got It!");
             }
-            System.out.println(correct);
 
-        } while (!correct);
-        System.out.println(correct);
+            System.out.println("Your Guess is: " + guessNumber);
+            System.out.println();
 
+        } while (number != guessNumber);
+
+        System.out.println("Your Guess is Correct!");
+
+        input.close();
     }
 }
